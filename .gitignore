@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+database/chroma_db/*
+!database/chroma_db/.gitkeep
